@@ -1,129 +1,151 @@
 # Drzewo genealogiczne — Marcin Zięba
 
-Stan na 28.12.2026. Etap 2: dziadkowie ojczyści potwierdzeni przez Marcina (28.12.2026).
+Stan na 28.12.2026. Etap 3: odnalezione karty meldunkowe dziadków z Austrii (Arolsen Archives)
+i na ich podstawie linie w księgach parafialnych (indeksy Geneteki).
 
-## Drzewo (stan obecny)
+Oznaczenia pewności: **[P]** potwierdzone przez rodzinę lub dokument dotyczący wprost tej osoby,
+**[D]** wynika z dokumentu/indeksu, **[H]** hipoteza — wymaga sprawdzenia.
+
+## Drzewo
 
 ```mermaid
 graph TD
-    PD1["Henryk Zięba<br/>ur. 23.11.1918<br/>zm. 06.03.2007"] --> O
-    PB1["Helena Zięba z d. ?<br/>ur. 12.04.1919<br/>zm. 21.01.2003"] --> O
-    PD2["dziadek macierzysty<br/>? Osiadacz"] --> M
-    PB2["babcia macierzysta<br/>?"] --> M
-    O["Krzysztof Zięba<br/>ur. 14.12.1961<br/>zm. 30.08.2018"] --> P
-    M["Maria Zięba z d. Osiadacz<br/>ur. 29.12.1961"] --> P
-    P["Marcin Zięba<br/>ur. 29.12.1988, Dębno"]
+    MZ["Maciej (Mateusz) Zięba<br/>+ Petronela Mituta"] --> WZ
+    PK["Piotr Krasiński (Kraśnicki)<br/>+ Marianna Czubińska"] --> KK
+    WA["Walenty Aniołkiewicz<br/>+ Józefa Bartkiewicz (ok. 1826–1905)"] --> JA
+    JB["Józef Bubiński (Buba)<br/>+ Katarzyna Stefańska (zm. 1905)<br/>ślub 1850"] --> MB
+    WZ["Wawrzyniec Zięba<br/>ok. 1862–1917"] --> MiZ
+    KK["Katarzyna Krasińska<br/>ok. 1858–1914"] --> MiZ
+    JA["Józef Aniołkiewicz<br/>zm. 1911"] --> SA
+    MB["Marianna Bubińska"] --> SA
+    MiZ["[H] Mieczysław Zięba<br/>ur. 15.06.1895 Łódź-Bałuty"] -.-> H
+    SA["[H] Stefania Aniołkiewicz<br/>1885–1961"] -.-> H
+    JSl["Jakub Słowik<br/>+ Franciszka Denda"] --> BS
+    PP["Paweł Przybyłowicz<br/>+ Marianna Kukułka"] --> MP
+    AS["Aleksander Serwoński<br/>+ Magdalena Płaczek"] --> JS
+    KW["Klemens Witek<br/>+ Józefa Kukułka"] --> MW
+    BS["Błażej Słowik"] --> FS
+    MP["Magdalena Przybyłowicz<br/>zm. 1919"] --> FS
+    JS["Jan Serwoński"] --> ES
+    MW["Marianna Witek<br/>zm. 1904"] --> ES
+    FS["Franciszek Słowik"] --> HE
+    ES["Ewa Serwońska (Serwińska)"] --> HE
+    H["Henryk Zięba<br/>ur. 23.11.1918 Pęczniew<br/>zm. 06.03.2007"] --> O
+    HE["Helena Słowik<br/>ur. 12.04.1919 Jodłówka Tuchowska<br/>zm. 21.01.2003"] --> O
+    PD2["? Osiadacz"] --> M
+    PB2["?"] --> M
+    O["Krzysztof Zięba<br/>1961–2018"] --> P
+    M["Maria z d. Osiadacz<br/>ur. 1961"] --> P
+    P["Marcin Zięba<br/>ur. 29.12.1988 Dębno"]
 ```
 
-## Pewne (podane przez rodzinę)
+Linia przerywana = powiązanie hipotetyczne (brak aktu urodzenia Henryka w indeksie).
 
-| Osoba | Urodzenie | Zgon | Uwagi |
-|---|---|---|---|
-| Marcin Zięba | 29.12.1988, Dębno | — | proband |
-| Krzysztof Zięba | 14.12.1961 | 30.08.2018 | ojciec |
-| Maria Zięba z d. Osiadacz | 29.12.1961 | — | matka |
-| Henryk Zięba | 23.11.1918 | 06.03.2007 | dziadek ojczysty; grób: prawdopodobnie Różańsko, I.5.27 |
-| Helena Zięba (nazwisko panieńskie nieznane) | 12.04.1919 | 21.01.2003 | babcia ojczysta; grób: prawdopodobnie Różańsko, I.10.20 |
+## Pokolenia
 
-## Tropy — NIEPOTWIERDZONE, do weryfikacji w rodzinie
+### I–II. Proband i rodzice [P]
+- Marcin Zięba, ur. 29.12.1988 w Dębnie.
+- Ojciec: Krzysztof Zięba, ur. 14.12.1961, zm. 30.08.2018.
+- Matka: Maria z d. Osiadacz, ur. 29.12.1961.
 
-Założenie robocze: chodzi o Dębno w woj. zachodniopomorskim (pow. myśliborski).
-Przemawia za tym rozkład nazwiska Osiadacz (ok. 95 osób w zachodniopomorskim).
-Jeśli to inne Dębno (np. k. Brzeska), poniższe tropy są nieaktualne.
+### III. Dziadkowie ojczyści
+**Henryk Zięba** [P], ur. 23.11.1918 w Pęczniewie, pow. turecki (dziś pow. poddębicki, łódzkie);
+zm. 06.03.2007; grób prawdopodobnie w Różańsku (I.5.27).
+- Źródło miejsca urodzenia [D]: austriacka karta meldunkowa „Ziemba Heinrich", ur. 23.11.1918,
+  Geburtsort Pęczniew, Kreis Turek, Polak, kawaler, rz.-kat., robotnik rolny.
+  Przybył z Mitterhausleiten 21.01.1944, mieszkał w Ulmerfeld nr 26 u Johanna Aichbergera,
+  wymeldowany 13.01.1945 do Neufurth (gm. Mauer), obóz firmy „Rausch…" (nazwa nieczytelna).
+  Arolsen Archives, zespół 2.2.2.1, dok. 74841254 (kartoteka Markt Ulmerfeld, przekazana 1997
+  przez miasto Amstetten, Dolna Austria).
 
-Groby o nazwisku Zięba w gminie Dębno (z fragmentów bazy cmentarze24.pl widocznych
-w wyszukiwarce; sama baza była niedostępna, więc danych nie dało się sprawdzić u źródła):
+**Helena z d. Słowik** [P/D], ur. 12.04.1919 w Jodłówce Tuchowskiej, pow. tarnowski (małopolskie);
+zm. 21.01.2003; grób prawdopodobnie w Różańsku (I.10.20).
+- Uwaga: rodzina pamiętała „Tarnopol" — w dokumencie jest **Tarnów**.
+- Źródło [D]: karta „Słowikówna Helena", ur. 12.04.1919 (na karcie dzień poprawiany 18/12),
+  panna, rz.-kat., robotnica rolna; ojciec Franciszek Słowik, matka Ewa z d. Serwińska.
+  Dziecko: **Wanda, ur. 15.01.1943 w Kolonii Popów (pow. Turek)** — ma własną kartę.
+  Pobyty: z Tarnowa 20.01.1940 do Ulmerfeld nr 161 (u Franza Steinlesbergera), wymeldowana
+  31.05.1942 „nieznane"; ponownie z Hinterholz, gm. Mitterhausleiten 20.01.1944; 21.03.1944
+  do urzędu pracy w Amstetten; od 27.03.1944 Graben 21, nr 66 (Regina Mader); potem Neufurth,
+  gm. Mauer. Arolsen Archives, zespół 2.2.2.1, dok. 74960155.
+- Dlaczego to ta sama para: ta sama kartoteka (Ulmerfeld), zgodne co do dnia daty urodzenia obojga,
+  oboje przybyli z Mitterhausleiten 20–21.01.1944 i oboje odeszli do Neufurth; córka Heleny
+  urodziła się w 1943 r. w rodzinnej okolicy Henryka.
+- Odrzucona: karta „Frotschak Helena", ur. 12.04.1919 w m. Dobra k. Łodzi — ta sama data, inna osoba.
 
-| Osoba | Urodzenie | Zgon | Cmentarz, kwatera |
-|---|---|---|---|
-| Henryk Zięba | 23.11.1918 | 06.03.2007 | prawdopodobnie Różańsko, I.5.27 |
-| Helena Zięba | 12.04.1919 | 21.01.2003 | prawdopodobnie Różańsko, I.10.20 |
-| Adam Zięba | 24.12.1945 | 08.06.2011 | prawdopodobnie Różańsko, I.2.35 |
-| Henryk Zięba | 25.02.1955 | 05.10.2018 | prawdopodobnie Różańsko, I.5.27 |
-| Dorota Zięba | 21.02.1973 | 28.05.2019 | Dębno, ul. Kościuszki, X.29.9 |
+Dzieci Henryka i Heleny:
+- [H] Wanda, ur. 15.01.1943, Kolonia Popów — do potwierdzenia w rodzinie.
+- [H] Adam, 24.12.1945–08.06.2011; Henryk, 25.02.1955–05.10.2018 (groby w Różańsku).
+- [P] Krzysztof, 14.12.1961–30.08.2018.
 
-Henryk (1918) i Helena (1919) to potwierdzeni dziadkowie ojczyści.
-Hipoteza do potwierdzenia: Adam (1945) i Henryk (1955) to bracia ojca
-(Henryk 1955 leży w tym samym grobie co dziadek). Dorota (1973) — pokrewieństwo nieznane.
-Grobu Krzysztofa Zięby (zm. 2018) nie udało się odnaleźć w internecie.
+### IV. Pradziadkowie
+Po stronie Heleny [D]: **Franciszek Słowik** i **Ewa (Hewa) Serwońska/Serwińska**,
+ślub 1915, par. Jodłówka Tuchowska, wieś Kozłówki.
 
-Nazwisko Osiadacz: ok. 1100 osób w Polsce, z czego 49% na Mazowszu
-(Grodzisk Mazowiecki, Wólka Grodziska, Mszczonów, Sobienie-Jeziory), dalej dolnośląskie,
-zachodniopomorskie i opolskie. Rodziny na ziemiach zachodnich to osadnicy po 1945 r.,
-więc korzenie Osiadaczy najpewniej leżą na Mazowszu lub na dawnych Kresach.
+Po stronie Henryka [H]: **Mieczysław Zięba** (ur. 15.06.1895, Łódź-Bałuty, par. NMP)
+i **Stefania Aniołkiewicz** (ur. 09.08.1885 Popów, zm. 21.10.1961 Uniejów),
+ślub 02.02.1914, par. Pęczniew, Kolonia Popów.
+- Za: jedyna rodzina Ziębów w Kolonii Popów; ich dzieci Anna (18.12.1914) i Stanisław
+  (19.04.1916, zm. 24.12.1999 w Popowie) — odstęp pasuje do urodzenia w XI 1918;
+  Helena rodziła w 1943 r. właśnie w Kolonii Popów.
+- Przeciw / niepewne: aktu urodzenia Henryka nie ma w indeksie par. Pęczniew 1918–1919
+  (indeks ma 96 i 102 akty, może być niepełny albo chrzest był w sąsiedniej parafii);
+  Mieczysław miałby przy ślubie 18 lat, a Stefania 28 — możliwe, ale warte sprawdzenia.
+- Inni Ziębowie w parafii: Kazimierz (ur. 1884) z Anną Kużawińską, Łyszkowice — ich córka
+  Kamila ur. 08.09.1919, co praktycznie wyklucza Henryka z XI 1918; Bronisław (ur. 1898),
+  ślub dopiero 1922 w Dobrowie. Wszyscy to bracia, synowie Wawrzyńca — więc pokolenie V
+  jest najpewniej takie samo niezależnie od tego, który z nich jest ojcem Henryka.
 
-## Kwerenda w Genetece (28.12.2026)
+### V. Prapradziadkowie
+- **Wawrzyniec Zięba** (ok. 1862 – 25.11.1917 Pęczniew) i **Katarzyna Krasińska/Kraśnicka**
+  (ok. 1858 – 07.01.1914 Łyszkowice). Ślub 16.01.1883, par. Pęczniew, Siedlątków.
+  Dzieci: Kazimierz 1884 (Siedlątków), Marianna 1888 (Łódź), Mieczysław 1895 (Łódź),
+  Bronisław 1898 i Ewa 1901 (Łyszkowice). Wawrzyniec ożenił się powtórnie 01.06.1914
+  z Heleną Niezabitowską z d. Lewicką.
+- **Józef Aniołkiewicz** (zm. 13.01.1911 Kolonia Popów) i **Marianna Bubińska**.
+  Ślub 13.02.1882, par. Pęczniew, Przywidz.
+- **Błażej Słowik** i **Magdalena Przybyłowicz** (zm. 1919). Ślub 1883, Jodłówka Tuchowska.
+- **Jan Serwoński** i **Marianna Witek** (zm. 1904). Ślub 1885, Jodłówka Tuchowska.
 
-Uwaga: pierwsza kwerenda dała błędny wynik „brak wpisu" (serwis zwracał puste listy).
-Po powtórzeniu z ponawianiem zapytań — urodzenia „Henryk Zięba" 1918–1919, cała Polska:
+### VI. 3×pradziadkowie
+- **Maciej (w drugim akcie: Mateusz) Zięba** i **Petronela Mituta** — rodzice Wawrzyńca.
+  Niezgodność: indeks zgonu Wawrzyńca (1917) podaje rodziców „Wawrzyniec i Marianna".
+- **Piotr Krasiński** i **Marianna Czubińska** — rodzice Katarzyny.
+- **Walenty Aniołkiewicz** i **Józefa Bartkiewicz** (ok. 1826 – 1905 Kol. Urszulin, par. Drużbin).
+- **Józef Bubiński (Buba)** i **Katarzyna Stefańska** (zm. 31.03.1905 Przywidz), ślub 1850 Pęczniew.
+- **Jakub Słowik** i **Franciszka Denda** — rodzice Błażeja.
+- **Paweł Przybyłowicz** i **Marianna Kukułka** — rodzice Magdaleny.
+- **Aleksander Serwoński** i **Magdalena Płaczek** — rodzice Jana.
+- **Klemens Witek** i **Józefa Kukułka** — rodzice Marianny.
 
-| Rok/akt | Parafia, wieś | Rodzice | Data ur. | Ocena |
-|---|---|---|---|---|
-| 1919/46 | Solec-Zdrój, Wełnin (świętokrzyskie) | Antoni i Katarzyna z d. Fortuna | brak w indeksie | jedyny kandydat niewykluczony |
-| 1919/42 | Koniecpol, Magdasz | Franciszek i Marianna z d. Nowak | 04.05.1919 | odpada (data) |
-| 1919/226 | Kielce | Jan i Zofia z d. Mieszczak | 24.07.1919 | odpada (data) |
-| 1917/62 | Góry, Bujnówka (pow. pińczowski) | Michał i Małgorzata z d. Juszczyk | 01.07.1917 | odpada (data) |
+### VII. 4×pradziadkowie
+- Jan Bartkiewicz i Katarzyna Serafińska (rodzice Józefy Bartkiewicz).
+- Paweł Buba i Marianna (rodzice Józefa Bubińskiego).
+- Andrzej Stefański i Stefania Błaszczyk (w akcie zgonu: Jachowicz) — rodzice Katarzyny Stefańskiej.
+- Trop: w Jodłówce Tuchowskiej (dawniej par. Rzepiennik Biskupi) w latach 1811–1829 rodzą się
+  dzieci Wojciecha Witka i Teresy Serwońskiej — możliwi przodkowie Klemensa Witka, niepotwierdzeni.
 
-- Śluby „Henryk Zięba" 1937–1947: tylko Henryk Antoni + Władysława Niewiadomska (Gorzkowice 1943) — inna osoba.
-- Tarnopol (par. rz.-kat.): indeks kończy się przed 1915 r., więc urodzenia Heleny (1919) w nim nie ma.
-- Większość parafii nie ma indeksów za 1918 r. — brak trafienia nie wyklucza żadnej miejscowości.
+## Linia macierzysta (Osiadacz) — brak danych
+Nazwisko: ok. 1100 osób w Polsce, 49% na Mazowszu (Grodzisk Mazowiecki, Wólka Grodziska,
+Mszczonów, Sobienie-Jeziory), ok. 95 osób w zachodniopomorskim. Potrzebne imiona rodziców mamy.
 
-## Hipotezy pochodzenia (do weryfikacji)
-
-Wskazówki od Marcina: Henryk „z centralnej Polski", Helena „chyba z Tarnopola".
-
-Henryk Zięba (ur. 23.11.1918):
-- H1 (słaba–średnia): Wełnin, par. Solec-Zdrój; syn Antoniego i Katarzyny z d. Fortuna.
-  Pasuje, jeśli urodzenie z 23.11.1918 zgłoszono dopiero wiosną 1919 (akt nr 46).
-  Sprawdzenie: skan aktu 46/1919 par. Solec-Zdrój (AP Kielce) — akt podaje dzień urodzenia.
-- H2 (najbardziej prawdopodobna): parafia niezindeksowana w Łódzkiem, Świętokrzyskiem
-  lub na Mazowszu — tam nazwisko Zięba jest najgęstsze (Opoczno, Końskie, Kielce, Pińczów).
-- H3 (odrzucone): Bujnówka 1917, Koniecpol 1919, Kielce 1919 — daty się nie zgadzają.
-
-Helena (ur. 12.04.1919):
-- H4: polska rodzina rzymskokatolicka z Tarnopola lub wsi w dawnym woj. tarnopolskim
-  („z Tarnopola" często znaczy z okolic). Księgi z 1919 r.: AGAD w Warszawie (zespół 301)
-  albo Archiwum Akt Zabużańskich USC Warszawa.
-- H5: rodzina greckokatolicka lub mieszana — wtedy chrzest w parafii gr.-kat.
-
-Jak się poznali — POTWIERDZONE przez Marcina (28.12.2026): na robotach przymusowych
-na terenie Austrii (wówczas Rzesza: Ostmark / okręgi Alpen- und Donau-Reichsgaue).
-Hipotezy H6/H7 w dawnym brzmieniu są nieaktualne. Wnioski:
-- Ślub Henryka i Heleny mógł być zawarty w Austrii (1944–1945, parafia lub obóz DP)
-  albo dopiero w Polsce po powrocie.
-- Adam (ur. 24.12.1945), jeśli jest ich synem, mógł urodzić się jeszcze w Austrii
-  (obóz dla dipisów) albo tuż po repatriacji — warto sprawdzić miejsce urodzenia w jego aktach.
-- Do Różańska trafili najpewniej jako repatrianci z Zachodu (1945–1946), nie transportem z Kresów.
-- Gdzie szukać: Arolsen Archives (karty robotników przymusowych i dipisów, podają datę
-  i miejsce urodzenia), austriackie archiwa krajowe (Landesarchive — kartoteki meldunkowe
-  i ubezpieczeniowe robotników), Fundacja „Polsko-Niemieckie Pojednanie" (wnioski
-  o odszkodowanie z lat 90. — dziadkowie żyli do 2003/2007, więc mogli je składać;
-  akta zawierają życiorys i miejsce urodzenia), akta PUR (punkt etapowy repatriantów).
-
-Rozstrzygnięcie wszystkich hipotez naraz: odpisy zupełne aktów zgonu Henryka (2007)
-i Heleny (2003) oraz aktu urodzenia Adama (1945) z USC w Dębnie — podają miejsce urodzenia,
-imiona rodziców i nazwisko panieńskie.
-
-## Dlaczego nie da się jeszcze pójść dalej wstecz
-
-- Akta metrykalne są jawne dopiero po 100 latach (urodzenia) i 80 latach (śluby, zgony).
-  Internetowe indeksy (Geneteka, Szukaj w Archiwach) kończą się więc ok. 1925–1945.
-- Dębno do 1945 r. było niemieckie (Neudamm). Przodkowie przyjechali skądinąd,
-  a bez nazwy tej miejscowości nie wiadomo, w której parafii szukać.
-- Zięba to bardzo częste nazwisko; bez imion dziadków i miejsca pochodzenia
-  każde „dopasowanie" byłoby zgadywaniem.
-
-## Co jest potrzebne, żeby ruszyć daleko wstecz
-
-1. Imiona i nazwiska panieńskie czworga dziadków, daty choćby przybliżone.
-2. Skąd rodziny przyjechały do Dębna po wojnie (wieś, parafia, powiat lub choć region).
-3. Odpis zupełny aktu urodzenia ojca i matki z USC w Dębnie — podaje rodziców
-   wraz z nazwiskami panieńskimi; akt małżeństwa dziadków poda pradziadków.
-4. Zdjęcia nagrobków rodzinnych i stare dokumenty (książeczki wojskowe, karty
-   repatriacyjne PUR, świadectwa chrztu).
+## Do sprawdzenia
+1. Akt urodzenia Henryka (XI 1918 lub początek 1919): USC Pęczniew albo AP Łódź, oddział
+   w Sieradzu — rozstrzyga, czy rodzicami są Mieczysław i Stefania.
+2. Odpis zupełny aktu zgonu Henryka (2007) i Heleny (2003), USC Dębno — to samo, szybciej.
+3. Czy w rodzinie była ciocia Wanda, ur. 1943?
+4. Karta Wandy Słowik w Arolsen (zespół 2.2.2.1) oraz dalsze karty z Neufurth/Mauer 1945.
+5. Urodzenie Wawrzyńca Zięby ok. 1862 i ślub Macieja Zięby z Petronelą Mitutą — nie ma ich
+   w indeksach łódzkiego ani wielkopolskiego; możliwe świętokrzyskie lub parafia niezindeksowana.
+6. Urodzenie Heleny (1919) i jej rodziców w księgach Jodłówki Tuchowskiej — indeksy są, aktów
+   nie oglądałem.
 
 ## Źródła
-
+- Arolsen Archives, https://collections.arolsen-archives.org/en/document/74841254 (Henryk)
+  i https://collections.arolsen-archives.org/en/document/74960155 (Helena).
+- Geneteka (geneteka.genealodzy.pl): par. Pęczniew, Drużbin, Łódź NMP, Łódź św. Krzyż, Dobrów,
+  Jodłówka Tuchowska — akty wymienione wyżej z datami.
+- Groby: cmentarze24.pl/debno (fragmenty z wyszukiwarki; strona zwracała 404).
 - https://nazwiska-polskie.pl/Osiadacz
-- https://debnowskietbs.pl/cmentarze/administrowane-cmentarze/
-- cmentarze24.pl/debno (fragmenty z wyszukiwarki; strona zwracała 404)
+- Wszystkie dane z Geneteki pochodzą z indeksów, nie ze skanów aktów — przed uznaniem
+  za pewne trzeba obejrzeć oryginał.
