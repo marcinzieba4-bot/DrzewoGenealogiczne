@@ -86,13 +86,19 @@ Helena (ur. 12.04.1919):
   albo Archiwum Akt Zabużańskich USC Warszawa.
 - H5: rodzina greckokatolicka lub mieszana — wtedy chrzest w parafii gr.-kat.
 
-Jak się poznali:
-- H6: syn Adam ur. 24.12.1945, więc para była razem najpóźniej w marcu 1945 — przed końcem
-  wojny i przed akcją osiedleńczą. Najprostsze wyjaśnienie: oboje byli robotnikami przymusowymi
-  w Rzeszy (być może właśnie w okolicach Neudamm/Dębna) i po wojnie zostali na miejscu.
-  Sprawdzenie: Arolsen Archives (wyszukiwanie po nazwisku i dacie urodzenia).
-- H7: Henryk trafił w czasie wojny w Tarnopolskie, a w 1945 przyjechali razem transportem
-  przesiedleńczym. Sprawdzenie: akta PUR w AP Szczecin / AP Gorzów.
+Jak się poznali — POTWIERDZONE przez Marcina (28.12.2026): na robotach przymusowych
+na terenie Austrii (wówczas Rzesza: Ostmark / okręgi Alpen- und Donau-Reichsgaue).
+Hipotezy H6/H7 w dawnym brzmieniu są nieaktualne. Wnioski:
+- Ślub Henryka i Heleny mógł być zawarty w Austrii (1944–1945, parafia lub obóz DP)
+  albo dopiero w Polsce po powrocie.
+- Adam (ur. 24.12.1945), jeśli jest ich synem, mógł urodzić się jeszcze w Austrii
+  (obóz dla dipisów) albo tuż po repatriacji — warto sprawdzić miejsce urodzenia w jego aktach.
+- Do Różańska trafili najpewniej jako repatrianci z Zachodu (1945–1946), nie transportem z Kresów.
+- Gdzie szukać: Arolsen Archives (karty robotników przymusowych i dipisów, podają datę
+  i miejsce urodzenia), austriackie archiwa krajowe (Landesarchive — kartoteki meldunkowe
+  i ubezpieczeniowe robotników), Fundacja „Polsko-Niemieckie Pojednanie" (wnioski
+  o odszkodowanie z lat 90. — dziadkowie żyli do 2003/2007, więc mogli je składać;
+  akta zawierają życiorys i miejsce urodzenia), akta PUR (punkt etapowy repatriantów).
 
 Rozstrzygnięcie wszystkich hipotez naraz: odpisy zupełne aktów zgonu Henryka (2007)
 i Heleny (2003) oraz aktu urodzenia Adama (1945) z USC w Dębnie — podają miejsce urodzenia,
