@@ -52,14 +52,51 @@ Nazwisko Osiadacz: ok. 1100 osób w Polsce, z czego 49% na Mazowszu
 zachodniopomorskie i opolskie. Rodziny na ziemiach zachodnich to osadnicy po 1945 r.,
 więc korzenie Osiadaczy najpewniej leżą na Mazowszu lub na dawnych Kresach.
 
-## Kwerenda w Genetece (28.12.2026) — bez wyniku
+## Kwerenda w Genetece (28.12.2026)
 
-- Urodzenia „Henryk Zięba" 1918–1919, wszystkie województwa + Ukraina, Białoruś, Litwa: brak wpisu.
-- Najbliższe trafienia, daty się nie zgadzają: Henryk Zięba 1917, par. Góry (pow. pińczowski),
-  wieś Bujnówka, rodzice Michał i Małgorzata z d. Juszczyk; Henryk Zięba 1920, Opoczno,
-  rodzice Józef i Marianna z d. Pawlińska. Nie ma podstaw, by łączyć je z dziadkiem.
-- Śluby „Henryk Zięba" 1937–1947: brak wpisu.
-- Wniosek: parafia dziadka nie jest zindeksowana za te lata. Potrzebna nazwa miejscowości.
+Uwaga: pierwsza kwerenda dała błędny wynik „brak wpisu" (serwis zwracał puste listy).
+Po powtórzeniu z ponawianiem zapytań — urodzenia „Henryk Zięba" 1918–1919, cała Polska:
+
+| Rok/akt | Parafia, wieś | Rodzice | Data ur. | Ocena |
+|---|---|---|---|---|
+| 1919/46 | Solec-Zdrój, Wełnin (świętokrzyskie) | Antoni i Katarzyna z d. Fortuna | brak w indeksie | jedyny kandydat niewykluczony |
+| 1919/42 | Koniecpol, Magdasz | Franciszek i Marianna z d. Nowak | 04.05.1919 | odpada (data) |
+| 1919/226 | Kielce | Jan i Zofia z d. Mieszczak | 24.07.1919 | odpada (data) |
+| 1917/62 | Góry, Bujnówka (pow. pińczowski) | Michał i Małgorzata z d. Juszczyk | 01.07.1917 | odpada (data) |
+
+- Śluby „Henryk Zięba" 1937–1947: tylko Henryk Antoni + Władysława Niewiadomska (Gorzkowice 1943) — inna osoba.
+- Tarnopol (par. rz.-kat.): indeks kończy się przed 1915 r., więc urodzenia Heleny (1919) w nim nie ma.
+- Większość parafii nie ma indeksów za 1918 r. — brak trafienia nie wyklucza żadnej miejscowości.
+
+## Hipotezy pochodzenia (do weryfikacji)
+
+Wskazówki od Marcina: Henryk „z centralnej Polski", Helena „chyba z Tarnopola".
+
+Henryk Zięba (ur. 23.11.1918):
+- H1 (słaba–średnia): Wełnin, par. Solec-Zdrój; syn Antoniego i Katarzyny z d. Fortuna.
+  Pasuje, jeśli urodzenie z 23.11.1918 zgłoszono dopiero wiosną 1919 (akt nr 46).
+  Sprawdzenie: skan aktu 46/1919 par. Solec-Zdrój (AP Kielce) — akt podaje dzień urodzenia.
+- H2 (najbardziej prawdopodobna): parafia niezindeksowana w Łódzkiem, Świętokrzyskiem
+  lub na Mazowszu — tam nazwisko Zięba jest najgęstsze (Opoczno, Końskie, Kielce, Pińczów).
+- H3 (odrzucone): Bujnówka 1917, Koniecpol 1919, Kielce 1919 — daty się nie zgadzają.
+
+Helena (ur. 12.04.1919):
+- H4: polska rodzina rzymskokatolicka z Tarnopola lub wsi w dawnym woj. tarnopolskim
+  („z Tarnopola" często znaczy z okolic). Księgi z 1919 r.: AGAD w Warszawie (zespół 301)
+  albo Archiwum Akt Zabużańskich USC Warszawa.
+- H5: rodzina greckokatolicka lub mieszana — wtedy chrzest w parafii gr.-kat.
+
+Jak się poznali:
+- H6: syn Adam ur. 24.12.1945, więc para była razem najpóźniej w marcu 1945 — przed końcem
+  wojny i przed akcją osiedleńczą. Najprostsze wyjaśnienie: oboje byli robotnikami przymusowymi
+  w Rzeszy (być może właśnie w okolicach Neudamm/Dębna) i po wojnie zostali na miejscu.
+  Sprawdzenie: Arolsen Archives (wyszukiwanie po nazwisku i dacie urodzenia).
+- H7: Henryk trafił w czasie wojny w Tarnopolskie, a w 1945 przyjechali razem transportem
+  przesiedleńczym. Sprawdzenie: akta PUR w AP Szczecin / AP Gorzów.
+
+Rozstrzygnięcie wszystkich hipotez naraz: odpisy zupełne aktów zgonu Henryka (2007)
+i Heleny (2003) oraz aktu urodzenia Adama (1945) z USC w Dębnie — podają miejsce urodzenia,
+imiona rodziców i nazwisko panieńskie.
 
 ## Dlaczego nie da się jeszcze pójść dalej wstecz
 
