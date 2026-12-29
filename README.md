@@ -14,7 +14,7 @@ graph TD
     PK["Piotr Krasiński (Kraśnicki)<br/>+ Marianna Czubińska"] --> KK
     WA["Walenty Aniołkiewicz<br/>+ Józefa Bartkiewicz (ok. 1826–1905)"] --> JA
     JB["Józef Bubiński (Buba)<br/>+ Katarzyna Stefańska (zm. 1905)<br/>ślub 1850"] --> MB
-    WZ["Wawrzyniec Zięba<br/>ok. 1862–1917"] --> MiZ
+    WZ["Wawrzyniec Zięba<br/>ok. 1859–1917"] --> MiZ
     KK["Katarzyna Krasińska<br/>ok. 1858–1914"] --> MiZ
     JA["Józef Aniołkiewicz<br/>zm. 1911"] --> SA
     MB["Marianna Bubińska"] --> SA
@@ -97,12 +97,13 @@ i **Stefania Aniołkiewicz** (ur. 09.08.1885 Popów, zm. 21.10.1961 Uniejów),
   jest najpewniej takie samo niezależnie od tego, który z nich jest ojcem Henryka.
 
 ### V. Prapradziadkowie
-- **Wawrzyniec Zięba** (ok. 1862 – 25.11.1917 Pęczniew) i **Katarzyna Krasińska/Kraśnicka**
-  (ok. 1858 – 07.01.1914 Łyszkowice). Ślub 16.01.1883, par. Pęczniew, Siedlątków.
+- **Wawrzyniec Zięba** (ok. 1859 Gaj, par. Dobrów, pow. kolski – 25.11.1917 Pęczniew) i **Katarzyna Krasińska/Kraśnicka**
+  (ok. 1858–1862 Chełmno nad Nerem – 07.01.1914 Łyszkowice). Ślub 16.01.1883, par. Pęczniew, Siedlątków.
   Dzieci: Kazimierz 1884 (Siedlątków), Marianna 1888 (Łódź), Mieczysław 1895 (Łódź),
   Bronisław 1898 i Ewa 1901 (Łyszkowice). Wawrzyniec ożenił się powtórnie 01.06.1914
   z Heleną Niezabitowską z d. Lewicką.
-- **Józef Aniołkiewicz** (zm. 13.01.1911 Kolonia Popów) i **Marianna Bubińska**.
+- **Józef Aniołkiewicz** (08.03.1857 Nowa Wieś, par. Bałdrzychów – 13.01.1911 Kolonia Popów)
+  i **Marianna Bubińska** (ur. 1859 Przywidz, akt 9).
   Ślub 13.02.1882, par. Pęczniew, Przywidz.
 - **Błażej Słowik** i **Magdalena Przybyłowicz** (zm. 1919). Ślub 1883, Jodłówka Tuchowska.
 - **Jan Serwoński** i **Marianna Witek** (zm. 1904). Ślub 1885, Jodłówka Tuchowska.
@@ -111,8 +112,9 @@ i **Stefania Aniołkiewicz** (ur. 09.08.1885 Popów, zm. 21.10.1961 Uniejów),
 - **Maciej (w drugim akcie: Mateusz) Zięba** i **Petronela Mituta** — rodzice Wawrzyńca.
   Niezgodność: indeks zgonu Wawrzyńca (1917) podaje rodziców „Wawrzyniec i Marianna".
 - **Piotr Krasiński** i **Marianna Czubińska** — rodzice Katarzyny.
-- **Walenty Aniołkiewicz** i **Józefa Bartkiewicz** (ok. 1826 – 1905 Kol. Urszulin, par. Drużbin).
-- **Józef Bubiński (Buba)** i **Katarzyna Stefańska** (zm. 31.03.1905 Przywidz), ślub 1850 Pęczniew.
+- **Walenty Aniołkiewicz** (ur. 09.02.1831 Porszewice, par. Górka Pabianicka, akt 11) i
+  **Józefa Bartkiewicz** (ok. 1826 – 1905 Kol. Urszulin, par. Drużbin). Ślub 03.08.1851 Jeziorsko (Zakrzew).
+- **Józef Bubiński (Buba)** (ur. 20.01.1832 Wola Sipińska, par. Zadzim, akt 9) i **Katarzyna Stefańska** (zm. 31.03.1905 Przywidz), ślub 1850 Pęczniew.
 - **Jakub Słowik** i **Franciszka Denda** — rodzice Błażeja.
 - **Paweł Przybyłowicz** i **Marianna Kukułka** — rodzice Magdaleny.
 - **Aleksander Serwoński** i **Magdalena Płaczek** — rodzice Jana.
@@ -125,20 +127,77 @@ i **Stefania Aniołkiewicz** (ur. 09.08.1885 Popów, zm. 21.10.1961 Uniejów),
 - Trop: w Jodłówce Tuchowskiej (dawniej par. Rzepiennik Biskupi) w latach 1811–1829 rodzą się
   dzieci Wojciecha Witka i Teresy Serwońskiej — możliwi przodkowie Klemensa Witka, niepotwierdzeni.
 
+### VII–VIII. Przodkowie urodzeni przed 1800 r. (stan na 29.12.2026)
+Linia Aniołkiewiczów (przez prababkę Stefanię) — z aktów oglądanych na skanach [D]:
+- **Piotr Aniołkiewicz**, ur. ok. IV 1801 w par. Zduńska Wola, i **Agata Rybicka**, ur. ok. 1805
+  w par. Mikołajewice. Ślub 31.01.1824, Mikołajewice (wieś Prusinowice), akt 7. Dzieci: Franciszek 1825
+  i Salomea 1833 (Prusinowice), Walenty 1831 (Porszewice), Agata ok. 1831 (zm. 1880 Łódź).
+  Możliwy zgon Piotra: 09.11.1853, Folwark Łask, „lat 60" [H — wiek się nie zgadza o kilka lat].
+- **Paweł Aniołkiewicz i Józefa (Józefata)** — rodzice Piotra, w 1824 r. żyją w Prusinowicach.
+  Córka Franciszka ochrzczona w 1798 r. w Zduńskiej Woli (Czekaj miasteczko) → Paweł ur. ok. 1765–1775.
+  **Najstarszy udokumentowany przodek.**
+- **Jacenty (Jacek) Rybicki i Marianna** — rodzice Agaty, w 1824 r. w Prusinowicach; syn Piotr Rybicki
+  ur. ok. 1803 w Prusinowicach (zm. 1848 Łaziska, par. Dłutów) → Jacenty ur. przed ok. 1780.
+- **Paweł Buba**, ur. ok. 1807, i **Marianna Pawłowna/Pawlak**, ur. ok. 1812 — rodzice Józefa Bubińskiego.
+
+Linia Heleny Słowik (Jodłówka Tuchowska, par. Rzepiennik Biskupi) — tylko z indeksów [D/H]:
+- **Aleksander Serwoński** (s. Wojciecha i Agnieszki) ⚭ 1844 Rzepiennik Biskupi **Magdalena Płaczek**.
+- **Paweł Płaczek** ⚭ 1816 Rzepiennik Biskupi **Zuzanna Pole** (c. **Marcina i Marianny Pole**) — rodzice
+  Magdaleny; Paweł ur. ok. 1790, Marcin Pole ur. ok. 1760–1770.
+- **Wojciech Serwoński**: w 1807 r. ślub Wojciecha Serwońskiego z Agatą Pietruszą (Rzepiennik Biskupi) [H —
+  w akcie syna matka to „Agnieszka"]; wcześniej Wojciech Serwoński i Zofia Starzyk mają dzieci
+  w Kozłówkach 1792–1795 (ta sama rodzina, pokolenie niepewne).
+- **Klemens Witek** (s. Wojciecha i Tekli Słowik) ⚭ 1857 Jodłówka Tuchowska **Józefa Kukułka**.
+  Możliwy ślub rodziców: 1833 Wojciech Witek ⚭ Tekla Macior (c. Macieja i Agnieszki Słowik) [H].
+- **Maciej Kukułka** (s. **Błażeja Kukułki i Marianny Słowik**) ⚭ 1826 Rzepiennik Biskupi **Marianna Bajorek**
+  (c. **Marcina Bajorka i Katarzyny Wantuch**) — rodzice Józefy. Błażej i Marcin ur. ok. 1770–1780.
+- **Paweł Przybyłowicz** (s. Antoniego i Agnieszki Kukułki) ⚭ 1859 Jodłówka Tuchowska (Nosalowa)
+  **Marianna Kukułka** (ur. 1832, c. Józefa Kukułki i Katarzyny Witek).
+- Jakub Słowik i Franciszka Denda — ślubu nie znalazłem. Uwaga: w 1864 r. w Kozłówkach żeni się
+  Błażej Słowik, s. Jakuba i Franciszki, z Anielą Kukułką — możliwe pierwsze małżeństwo „naszego" Błażeja.
+
+Ściana: linia Ziębów kończy się na Macieju Ziębie (gospodarz we wsi Gaj, par. Dobrów) i Petroneli Mitucie
+(zm. przed 1883). Księgi Dobrowa sprzed 1902 i Chełmna nie są zindeksowane ani dostępne online.
+
+## Czym się zajmowali
+| Osoba | Zajęcie | Źródło |
+|---|---|---|
+| Henryk Zięba (1918–2007) | robotnik rolny na robotach przymusowych w Austrii (Landarbeiter) | karta meldunkowa Ulmerfeld 1944 |
+| Helena Słowik (1919–2003) | robotnica rolna na robotach przymusowych (Landarbeiterin) | karta meldunkowa Ulmerfeld 1940–44 |
+| Mieczysław Zięba (ur. 1895) | 1914: „przy ojcu rolniku" w Łyszkowicach; 1916: gospodarz w Kolonii Popów | akt ślubu 8/1914, akt ur. 26/1916 Pęczniew |
+| Stefania Aniołkiewicz (1885–1961) | przy matce rolniczce w Kolonii Popów | akt ślubu 8/1914 |
+| Wawrzyniec Zięba (ok. 1859–1917) | 1883: służący (parobek) w Siedlątkowie; 1914: rolnik w Łyszkowicach; ok. 1888–1895 w Łodzi (dzieci chrzczone na Bałutach) | akty ślubu 1/1883 i 29/1914 Pęczniew |
+| Maciej Zięba | gospodarz we wsi Gaj | akt 1/1883 |
+| Piotr Krasiński (Kraśnicki) | gospodarz, 1883 w Siedlątkowie | akt 1/1883 |
+| Józef Aniołkiewicz (1857–1911) | **kowal** we wsi Charchów Pański (1882), potem gospodarz w Kolonii Popów | akt ślubu 11/1882 Pęczniew |
+| Walenty Aniołkiewicz (ur. 1831) | **kowal** w Nowej Wsi (1857), potem gospodarz w Urszulinie | akt ur. 5/1857 Bałdrzychów (odczyt „kowal" potwierdza zawód syna) |
+| Piotr Aniołkiewicz (ur. ok. 1801) | **majster stelmach** (kołodziej) w Prusinowicach, tytułowany „sławetny" | akt ślubu 7/1824 Mikołajewice |
+| Paweł Aniołkiewicz (ur. ok. 1770) | **stelmach** w Prusinowicach | akt 7/1824 |
+| Jacenty Rybicki (ur. przed 1780) | **kowal** w Prusinowicach | akt 7/1824 |
+| Paweł Buba (ur. ok. 1807) | służący dworski w Woli Sipińskiej | akt ur. 9/1832 Zadzim |
+| Józef Bubiński, Katarzyna Stefańska | gospodarze w Przywidzu | akt 11/1882 |
+| Słowikowie, Serwońscy, Witkowie, Kukułkowie, Przybyłowicze | chłopi galicyjscy (zagrodnicy/kmiecie) — zawodów w indeksach brak [H] | indeksy Geneteki |
+
+Wniosek: po mieczu Ziębowie to chłopi-gospodarze z pogranicza Wielkopolski i ziemi sieradzkiej; rodzina
+prababki Stefanii to trzy pokolenia **rzemieślników wiejskich** (stelmachowie i kowale, tytuł „sławetny"
+przysługiwał rzemieślnikom i mieszczanom), którzy dopiero ok. 1880 r. osiedli na roli.
+
 ## Linia macierzysta (Osiadacz) — brak danych
 Nazwisko: ok. 1100 osób w Polsce, 49% na Mazowszu (Grodzisk Mazowiecki, Wólka Grodziska,
 Mszczonów, Sobienie-Jeziory), ok. 95 osób w zachodniopomorskim. Potrzebne imiona rodziców mamy.
 
 ## Do sprawdzenia
-1. Akt urodzenia Henryka (XI 1918 lub początek 1919): USC Pęczniew albo AP Łódź, oddział
-   w Sieradzu — rozstrzyga, czy rodzicami są Mieczysław i Stefania.
-2. Odpis zupełny aktu zgonu Henryka (2007) i Heleny (2003), USC Dębno — to samo, szybciej.
-3. Czy w rodzinie była ciocia Wanda, ur. 1943?
-4. Karta Wandy Słowik w Arolsen (zespół 2.2.2.1) oraz dalsze karty z Neufurth/Mauer 1945.
-5. Urodzenie Wawrzyńca Zięby ok. 1862 i ślub Macieja Zięby z Petronelą Mitutą — nie ma ich
-   w indeksach łódzkiego ani wielkopolskiego; możliwe świętokrzyskie lub parafia niezindeksowana.
-6. Urodzenie Heleny (1919) i jej rodziców w księgach Jodłówki Tuchowskiej — indeksy są, aktów
-   nie oglądałem.
+1. **Akt urodzenia Henryka: nr 24 z 1936 r., par./USC Pęczniew.** W skorowidzu urodzeń z 1918 r. dopisano
+   atramentem „Zięba Henryk 24/1936" — urodzenie zarejestrowano dopiero w 1936 r. Ten akt rozstrzygnie,
+   czy rodzicami są Mieczysław i Stefania. Wniosek o odpis zupełny: USC Pęczniew (wnuk ma prawo).
+2. Odpis zupełny aktu zgonu Henryka (2007) i Heleny (2003), USC Dębno — podaje rodziców.
+3. Ciocia Wanda (ur. 15.01.1943 Kolonia Popów) — potwierdzona przez rodzinę; jej akt urodzenia też w USC Pęczniew.
+4. Księgi par. Dobrów sprzed 1902 r. (AP Poznań o. Konin / FamilySearch): urodzenie Wawrzyńca ok. 1859 w Gaju,
+   ślub Macieja Zięby z Petronelą Mitutą ok. 1850 — to otwiera Ziębów przed 1800 r.
+5. Księgi par. Chełmno nad Nerem: urodzenie Katarzyny Krasińskiej ok. 1860.
+6. Księgi par. Zduńska Wola 1790–1801: chrzest Piotra Aniołkiewicza i ślub Pawła z Józefą.
+7. Księgi Rzepiennika Biskupiego (AD Tarnów): akty Heleny (1919) i jej przodków — dotąd tylko indeksy.
+8. Linia mamy (Osiadacz) — potrzebne imiona jej rodziców.
 
 ## Źródła
 - Arolsen Archives, https://collections.arolsen-archives.org/en/document/74841254 (Henryk)
