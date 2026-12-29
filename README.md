@@ -209,7 +209,7 @@ prababki Stefanii to trzy pokolenia **rzemieślników wiejskich** (stelmachowie 
 przysługiwał rzemieślnikom i mieszczanom), którzy dopiero ok. 1880 r. osiedli na roli.
 
 ## Linia macierzysta (Osiadacz) — stan na 29.12.2026
-**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz (ur. 19.06.1931, zm. 18.07.2000 — wg wnuka; miejsce urodzenia i rodzice nieznani) i Janina (nazwisko panieńskie nieznane), według rodziny
+**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz (ur. 19.06.1931, zm. 18.07.2000 — wg wnuka; po wojnie w **Warnicach, gm. Dębno**; rodzice nieznani) i Janina (nazwisko panieńskie nieznane), według rodziny
 z okolic Buczacza (dawne woj. tarnopolskie, dziś Ukraina). Dat i miejsc urodzenia brak — bez nich nie da się
 jeszcze przypiąć Kazimierza do konkretnej gałęzi.
 
@@ -223,6 +223,12 @@ jeszcze przypiąć Kazimierza do konkretnej gałęzi.
 - Potwierdzenie kierunku przesiedlenia: w wątku „Szukam Osiadacz / Romańczuk" (kresy24.pl, 10.01.2022) potomek
   pisze, że Marcela Romańczuk **z d. Osiadacz** z synem Antonim została przesiedlona z Petlikowiec do
   **Warnic koło Dębna**. Rodzina Romańczuków z Warnic to prawdopodobni krewni.
+- Rodzina potwierdziła (29.12.2026), że dziadkowie mieszkali w Warnicach — pochodzenie z Petlikowiec
+  Starych uznaję za niemal pewne [D/H]; do zamknięcia brakuje imienia ojca Kazimierza.
+- Baza rodzin z Petlikowiec: luszpinski.net/genealogy (ok. 170 Osiadaczów, urodzenia do 1896 r.).
+  Możliwi ojcowie Kazimierza (mężczyźni ur. 1883–1913, którzy przeżyli dzieciństwo): Grzegorz 1883,
+  Joachim 1888 (zm. 1955), Józef 1888, Michał 1888, Wacław 1889, Maciej 1891 (dwóch), Jan 1892, Tomasz 1894,
+  Jan 1895, Roch 1895, Błażej 1896, Leon 1896, Hilary 1913 (zm. 1993).
 - Drugie duże gniazdo nazwiska to Myślatycze k. Mościsk (rodziny głównie greckokatolickie) — mniej
   prawdopodobne, ale niewykluczone.
 
