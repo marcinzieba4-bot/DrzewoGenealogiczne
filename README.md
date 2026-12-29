@@ -209,7 +209,7 @@ prababki Stefanii to trzy pokolenia **rzemieślników wiejskich** (stelmachowie 
 przysługiwał rzemieślnikom i mieszczanom), którzy dopiero ok. 1880 r. osiedli na roli.
 
 ## Linia macierzysta (Osiadacz) — stan na 29.12.2026
-**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz i Janina (nazwisko panieńskie nieznane), według rodziny
+**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz (ur. ok. 1930–1931, zm. 2000 — wg wnuka) i Janina (nazwisko panieńskie nieznane), według rodziny
 z okolic Buczacza (dawne woj. tarnopolskie, dziś Ukraina). Dat i miejsc urodzenia brak — bez nich nie da się
 jeszcze przypiąć Kazimierza do konkretnej gałęzi.
 
