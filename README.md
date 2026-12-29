@@ -229,6 +229,16 @@ jeszcze przypiąć Kazimierza do konkretnej gałęzi.
   Możliwi ojcowie Kazimierza (mężczyźni ur. 1883–1913, którzy przeżyli dzieciństwo): Grzegorz 1883,
   Joachim 1888 (zm. 1955), Józef 1888, Michał 1888, Wacław 1889, Maciej 1891 (dwóch), Jan 1892, Tomasz 1894,
   Jan 1895, Roch 1895, Błażej 1896, Leon 1896, Hilary 1913 (zm. 1993).
+- Według rodziny ojciec Kazimierza miał na imię **Jan albo Tomasz**; rodzina zna Romańczuków z Warnic.
+  W bazie są trzej pasujący kandydaci [H] (ojciec mógł też urodzić się po 1896 r., poza bazą):
+  - **A. Jan, ur. 04.03.1892**, s. Karola (ur. 1827) i Tekli Kapitanowicz (ur. 1855; c. Stanisława i Marii
+    Myszkowskiej); Karol s. Jana Osiadacza (1793–1873) i Jadwigi Rudkowskiej. Brat: Joachim (1888–1955 Lubnów).
+  - **B. Jan, ur. 27.12.1895**, s. Grzegorza (ur. 1863) i Wiktorii Wiszniowskiej (ur. 1870); Grzegorz s. Andrzeja
+    (1823–1883) i Michaliny Błażków; Andrzej s. Marcina i Konstancji Trębacz.
+  - **C. Tomasz, ur. 13.12.1894**, s. Karola (ur. 1868) i Marianny Anny Błażków (ur. 1873); Karol s. Hilarego
+    (ur. 1841) i Małgorzaty Żeromskiej; Hilary s. Andrzeja i Heleny Hreczyńskiej; Andrzej s. Macieja (ur. 1778)
+    i Katarzyny Kucharz; Maciej s. Franciszka i Zofii Sobskiej (ślub 1774).
+  Marcela Romańczuk z d. Osiadacz to jedna z trzech Marcel z bazy (ur. 1889, 1890 lub 1894).
 - Drugie duże gniazdo nazwiska to Myślatycze k. Mościsk (rodziny głównie greckokatolickie) — mniej
   prawdopodobne, ale niewykluczone.
 
