@@ -209,7 +209,7 @@ prababki Stefanii to trzy pokolenia **rzemieślników wiejskich** (stelmachowie 
 przysługiwał rzemieślnikom i mieszczanom), którzy dopiero ok. 1880 r. osiedli na roli.
 
 ## Linia macierzysta (Osiadacz) — stan na 29.12.2026
-**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz (ur. ok. 1930–1931, zm. 2000 — wg wnuka) i Janina (nazwisko panieńskie nieznane), według rodziny
+**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz (ur. 19.06.1931, zm. 18.07.2000 — wg wnuka; miejsce urodzenia i rodzice nieznani) i Janina (nazwisko panieńskie nieznane), według rodziny
 z okolic Buczacza (dawne woj. tarnopolskie, dziś Ukraina). Dat i miejsc urodzenia brak — bez nich nie da się
 jeszcze przypiąć Kazimierza do konkretnej gałęzi.
 
@@ -220,6 +220,9 @@ jeszcze przypiąć Kazimierza do konkretnej gałęzi.
   transport trafił do **Warnic (gm. Dębno)**, inne do Jelenina (gm. Chojna), Bytomia, pod Otmuchów
   i do Dzikowic k. Szprotawy. Na cmentarzu w Jeleninie leżą Fabian (1899–1983), Genowefa (1901–1972)
   i Wiktor (1904–1985) Osiadaczowie z Petlikowiec.
+- Potwierdzenie kierunku przesiedlenia: w wątku „Szukam Osiadacz / Romańczuk" (kresy24.pl, 10.01.2022) potomek
+  pisze, że Marcela Romańczuk **z d. Osiadacz** z synem Antonim została przesiedlona z Petlikowiec do
+  **Warnic koło Dębna**. Rodzina Romańczuków z Warnic to prawdopodobni krewni.
 - Drugie duże gniazdo nazwiska to Myślatycze k. Mościsk (rodziny głównie greckokatolickie) — mniej
   prawdopodobne, ale niewykluczone.
 
