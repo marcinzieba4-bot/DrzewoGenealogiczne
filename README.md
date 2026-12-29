@@ -208,9 +208,36 @@ Wniosek: po mieczu Ziębowie to chłopi-gospodarze z pogranicza Wielkopolski i z
 prababki Stefanii to trzy pokolenia **rzemieślników wiejskich** (stelmachowie i kowale, tytuł „sławetny"
 przysługiwał rzemieślnikom i mieszczanom), którzy dopiero ok. 1880 r. osiedli na roli.
 
-## Linia macierzysta (Osiadacz) — brak danych
-Nazwisko: ok. 1100 osób w Polsce, 49% na Mazowszu (Grodzisk Mazowiecki, Wólka Grodziska,
-Mszczonów, Sobienie-Jeziory), ok. 95 osób w zachodniopomorskim. Potrzebne imiona rodziców mamy.
+## Linia macierzysta (Osiadacz) — stan na 29.12.2026
+**Dziadkowie macierzyści [P]:** Kazimierz Osiadacz i Janina (nazwisko panieńskie nieznane), według rodziny
+z okolic Buczacza (dawne woj. tarnopolskie, dziś Ukraina). Dat i miejsc urodzenia brak — bez nich nie da się
+jeszcze przypiąć Kazimierza do konkretnej gałęzi.
+
+**Hipoteza pochodzenia [H, mocna]: Petlikowce Stare, pow. buczacki.**
+- To jedyne gniazdo nazwiska Osiadacz w powiecie buczackim; parafia rzym.-kat. Petlikowce Stare
+  (wsie: Petlikowce Stare i Nowe, Bielawińce, Bobulińce, Kujdanów, Ossowce).
+- Polaków z Petlikowiec wysiedlono w 1945 r. kilkoma transportami; według relacji mieszkańców jeden
+  transport trafił do **Warnic (gm. Dębno)**, inne do Jelenina (gm. Chojna), Bytomia, pod Otmuchów
+  i do Dzikowic k. Szprotawy. Na cmentarzu w Jeleninie leżą Fabian (1899–1983), Genowefa (1901–1972)
+  i Wiktor (1904–1985) Osiadaczowie z Petlikowiec.
+- Drugie duże gniazdo nazwiska to Myślatycze k. Mościsk (rodziny głównie greckokatolickie) — mniej
+  prawdopodobne, ale niewykluczone.
+
+**Ród Osiadaczów w Petlikowcach Starych (indeksy Geneteki, księgi AGAD zesp. 301 i FamilySearch):**
+- 1711 — chrzest Jakuba, s. **Jana i Anny Osiadaczów** (najstarszy wpis).
+- ok. 1770–1783 — dwie rodziny: **Wawrzyniec** (dzieci Kacper 1772, Franciszek 1775, Klara 1778, Jan)
+  oraz **Franciszek ⚭ 23.01.1774 Zofia Sobska/Szopska** (dzieci Jadwiga 1775, Maciej 1778,
+  Kazimierz 1780, Walenty 1783, Jan).
+- Pokolenie ur. ok. 1780–1800: Kazimierz ⚭ Agata Błażków; Maciej ⚭ Katarzyna Kucharz;
+  Jan ⚭ Jadwiga Rudkowska; Marcin ⚭ Konstancja Trębacz.
+- Pokolenie ur. ok. 1805–1830: Tomasz ⚭ 1829 Aniela Skotnicka; Hieronim ⚭ 1836 Anna Żułkowska;
+  Andrzej ⚭ 1836 Katarzyna/Helena Hreczyńska; Józef ⚭ 1851 Jadwiga Zimroz; Karol ⚭ 1861 Franciszka
+  Skotnicka; Franciszek ⚭ 1858 Kazimiera Czechowicz; Kazimierz ⚭ Innocenta Żeromska.
+- Pokolenie ur. ok. 1835–1865: Wienczysław ⚭ 1862 Dorota Łotocka; Hilary ⚭ 1862 Małgorzata Żeromska;
+  Jakub (1840–1907) ⚭ 1865 Katarzyna Blicharska; Szymon ⚭ Feuronia Dąbska; Tadeusz ⚭ Anna Ćwiek.
+- Indeks kończy się ok. 1865–1899; luka do urodzenia Kazimierza (zapewne ok. 1925–1940) to 2 pokolenia.
+Wszyscy Osiadaczowie z tej wsi wywodzą się najpewniej od jednej rodziny z początku XVIII w., więc niezależnie
+od gałęzi linia sięga tu co najmniej **ok. 1680 r.** (Jan Osiadacz, ojciec z 1711 r.).
 
 ## Do sprawdzenia
 1. **Akt urodzenia Henryka: nr 24 z 1936 r., par./USC Pęczniew.** W skorowidzu urodzeń z 1918 r. dopisano
@@ -223,7 +250,9 @@ Mszczonów, Sobienie-Jeziory), ok. 95 osób w zachodniopomorskim. Potrzebne imio
 5. Księgi par. Chełmno nad Nerem: urodzenie Katarzyny Krasińskiej ok. 1860.
 6. Księgi par. Zduńska Wola 1790–1801: chrzest Piotra Aniołkiewicza i ślub Pawła z Józefą.
 7. Księgi Rzepiennika Biskupiego (AD Tarnów): akty Heleny (1919) i jej przodków — dotąd tylko indeksy.
-8. Linia mamy (Osiadacz) — potrzebne imiona jej rodziców.
+8. Linia mamy: data i miejsce urodzenia Kazimierza Osiadacza, imiona jego rodziców, nazwisko panieńskie
+   Janiny — z odpisu zupełnego aktu urodzenia mamy (1961) albo aktu małżeństwa/zgonu dziadków (USC Dębno).
+   Akty urodzenia z Kresów sprzed 1945 r.: USC Warszawa-Śródmieście, Archiwum Akt Zabużańskich.
 
 ## Źródła
 - Arolsen Archives, https://collections.arolsen-archives.org/en/document/74841254 (Henryk)
