@@ -258,6 +258,33 @@ jeszcze przypiąć Kazimierza do konkretnej gałęzi.
 Wszyscy Osiadaczowie z tej wsi wywodzą się najpewniej od jednej rodziny z początku XVIII w., więc niezależnie
 od gałęzi linia sięga tu co najmniej **ok. 1680 r.** (Jan Osiadacz, ojciec z 1711 r.).
 
+### Fakty o Osiadaczach i Petlikowcach Starych (stan na 29.12.2026)
+Ojca Kazimierza nie rozstrzygam (decyzja 29.12.2026) — poniższe dotyczy całego rodu i wsi.
+- **Stan i zajęcie [D, skany AGAD zesp. 301]:** w akcie chrztu z 26.07.1711 rodzice Jakuba (Jan „Osiadalik"
+  i Anna) oraz w akcie ślubu z 23.01.1774 Franciszek Osiadacz i Zofia Sobska oznaczeni są skrótem „LL."
+  (*laboriosi*) — chłopi pracujący na roli, poddani dworu. W 1711 r. nazwisko zapisano jeszcze w formie
+  „Osiadalik/Osidalik"; od ok. 1770 r. stale „Osiadacz". Franciszek był w 1774 r. także świadkiem ślubu.
+- **Rolnicy na kilku morgach:** według wspomnień mieszkańców typowe gospodarstwo we wsi miało ok. 6 morgów,
+  chatę krytą strzechą, krowę i konia; przed 1939 r. gospodarze dokupywali na raty działki lasu z parcelacji
+  dworskiej. Pamiętnikarz S. Kubasiewicz zalicza Osiadaczów do „wschodniogalicyjskiej chłopskiej biedoty".
+  Wzmianek o sklepie, młynie, karczmie czy warsztacie prowadzonym przez Osiadaczów **nie znalazłem**.
+- **Pochodzenie nazwiska:** „osiadacz" to dosłownie osadnik, ten kto osiadł. Według relacji rodzinnej z wątku
+  kresy24.pl nazwisko nadawano przybyszom bez nazwiska, dlatego Osiadaczów było wielu i każda gałąź miała
+  przydomek (znane: Koda, Żyłka, Bocian) [tradycja ustna, niepotwierdzona].
+- **Służba wojskowa i roboty:** Stefan Osiadacz (s. Karola i Marianny Rudkowskiej) służył w KOP w Czortkowie;
+  Jan, syn Fabiana i Genowefy, był wywieziony na roboty przymusowe do Niemiec; Józef, mąż Wiktorii, wrócił
+  z wojska po 1945 r.; w 1948 r. „Osiadacz M." z Wrocławia szukał przez „Repatrianta" brata zaginionego
+  na robotach w Schmarsau (Hanower).
+- **Tragedia 1944 r.:** podczas walk frontowych na Strypie (kwiecień 1944) zginęły dwie córki sąsiadów
+  pamiętnikarza, 12-letnia Janina i 7-letnia Stefania Osiadaczówny.
+- **Wieś:** parafia fundowana w 1421 r.; do 1672 r. Petlikowce miały prawa miejskie i zamek, niszczone przez
+  Tatarów (1578, 1624, 1672, 1695); właściciele m.in. Lanckorońscy, Potoccy, Bielscy, Rogalińscy, przed 1939 r.
+  Korytowscy. Polacy mieszkali głównie na prawym brzegu Strypy. W 1938 r. wieś miała prąd z agregatu
+  w młynie, dom ludowy z łaźnią, mleczarnię, szkołę i ochronkę. Zimą 1943/44 zagrożenie ze strony UPA,
+  w 1944 r. front przeszedł przez środek wsi, w lipcu 1945 r. wysiedlenie (m.in. do Warnic).
+Źródła: kresy24.pl/petlikowce (tekst S. Trębacza i komentarze), luszpinski.pl/doc (wspomnienia
+S. Kubasiewicza, 2003), luszpinski.net/genealogy, skany AGAD 1/301/1059 i 1061.
+
 ## Do sprawdzenia
 1. **Akt urodzenia Henryka: nr 24 z 1936 r., par./USC Pęczniew.** W skorowidzu urodzeń z 1918 r. dopisano
    atramentem „Zięba Henryk 24/1936" — urodzenie zarejestrowano dopiero w 1936 r. Ten akt rozstrzygnie,
