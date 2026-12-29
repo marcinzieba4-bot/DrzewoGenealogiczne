@@ -148,7 +148,7 @@ Linia Heleny Słowik (Jodłówka Tuchowska, par. Rzepiennik Biskupi) — tylko z
   w akcie syna matka to „Agnieszka"]; wcześniej Wojciech Serwoński i Zofia Starzyk mają dzieci
   w Kozłówkach 1792–1795 (ta sama rodzina, pokolenie niepewne).
 - **Klemens Witek** (s. Wojciecha i Tekli Słowik) ⚭ 1857 Jodłówka Tuchowska **Józefa Kukułka**.
-  Możliwy ślub rodziców: 1833 Wojciech Witek ⚭ Tekla Macior (c. Macieja i Agnieszki Słowik) [H].
+  Ślub rodziców: 1817 Jodłówka Tuchowska, Wojciech Witek ⚭ Tekla Słowik (patrz niżej) [D].
 - **Maciej Kukułka** (s. **Błażeja Kukułki i Marianny Słowik**) ⚭ 1826 Rzepiennik Biskupi **Marianna Bajorek**
   (c. **Marcina Bajorka i Katarzyny Wantuch**) — rodzice Józefy. Błażej i Marcin ur. ok. 1770–1780.
 - **Paweł Przybyłowicz** (s. Antoniego i Agnieszki Kukułki) ⚭ 1859 Jodłówka Tuchowska (Nosalowa)
@@ -158,6 +158,32 @@ Linia Heleny Słowik (Jodłówka Tuchowska, par. Rzepiennik Biskupi) — tylko z
 
 Ściana: linia Ziębów kończy się na Macieju Ziębie (gospodarz we wsi Gaj, par. Dobrów) i Petroneli Mitucie
 (zm. przed 1883). Księgi Dobrowa sprzed 1902 i Chełmna nie są zindeksowane ani dostępne online.
+
+### VIII–IX. Pokolenie urodzone ok. 1730–1780 (stan na 29.12.2026, tylko indeksy)
+Linia Heleny, par. Rzepiennik Biskupi — indeks zaczyna się ok. 1778 r., więc to obecna granica:
+- **Marcin Pole** (s. **Jana Pole**, zm. 1800 Rzepiennik Biskupi) ⚭ 1784 **Maria Sobczyk** (c. **Szymona Sobczyka**)
+  — rodzice Zuzanny Płaczkowej. Jan Pole i Szymon Sobczyk ur. ok. **1725–1740** — najdawniejsi znani przodkowie.
+- **Marcin Bajorek** ⚭ 1784 Jodłówka Tuchowska **Katarzyna Wantuch** — rodzice Marianny (dzieci: Wojciech 1786,
+  Maciej 1787, Maria 1790). Oboje ur. ok. 1755–1765.
+- **Błażej Kukułka** ⚭ 1798 Jodłówka Tuchowska **Marianna Słowik** — rodzice Macieja. Ur. ok. 1770–1778.
+- **Wojciech Witek** (s. **Wawrzyńca Witka i Małgorzaty Zbilut**) ⚭ 1817 Jodłówka Tuchowska **Tekla Słowik**
+  (c. **Wawrzyńca Słowika i Zofii Szymańskiej**) — rodzice Klemensa. Dziadkowie ur. ok. 1760–1775.
+- **Józef Kukułka** (s. **Macieja Kukułki i Agnieszki Pawłowskiej**, ślub 1809) ⚭ 1831 **Katarzyna Witek**
+  (c. **Jakuba Witka i Marianny Moździerz**, ślub 1789 Nosalowa) — rodzice Marianny Przybyłowiczowej.
+- **Wojciech Serwoński**, ur. 1783 Rzepiennik Biskupi, s. **Jakuba Serwońskiego i Agaty** [H] — prawdopodobny
+  ojciec Aleksandra; Jakub ur. ok. 1750. Nazwisko Serwoński licznie w sąsiednich Szerzynach od 1753 r.
+Linia Aniołkiewiczów:
+- **Agata Rybicka** ur. 1805 w Prusinowicach (akt 6, c. Jacka i Marianny) — potwierdzone [D].
+- **Paweł Aniołkiewicz** ⚭ 23.07.1788 Chorzęcin (Świńsko) Helena Sikorska, „honestus" (rzemieślnik) [H] —
+  możliwy pierwszy ślub naszego Pawła. Uwaga: w 1801 r. w Zduńskiej Woli wdowa Józefa Aniołkiewicz
+  wychodzi za Bonawenturę Rutkowskiego — wymaga wyjaśnienia na skanach (FamilySearch).
+
+### Czy da się zejść do średniowiecza?
+Nie metrykami. Wszystkie linie są chłopskie lub rzemieślnicze, a dla takich rodzin jedynym źródłem imiennym
+są księgi parafialne — w Polsce prowadzone od ok. 1600 r., a zachowane zwykle od XVII–XVIII w.
+Realny cel: ok. 1650–1700 w par. Rzepiennik Biskupi (jeśli starsze księgi przetrwały w Archiwum
+Diecezjalnym w Tarnowie) i ok. 1700–1750 w Zduńskiej Woli/Korczewie. Głębiej prowadzi tylko genetyka
+(Y-DNA dla linii Ziębów) — daje pochodzenie rodu w skali tysięcy lat, ale bez nazwisk.
 
 ## Czym się zajmowali
 | Osoba | Zajęcie | Źródło |
